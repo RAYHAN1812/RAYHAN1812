@@ -66,7 +66,7 @@ Plan the films to rewatch before *Avengers: Doomsday* and book cinema seats for 
 
 ---
 
-### 🎓 ScholarStream — Scholarship platform &nbsp; [![Live](https://img.shields.io/badge/Live_demo-Visit-22c55e?style=flat-square)](https://stellular-swan-0515ad.netlify.app/) [![Repo](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github)](https://github.com/RAYHAN1812/Scholar_Stream)
+### 🎓 ScholarStream — Scholarship platform &nbsp; [![Live](https://img.shields.io/badge/Live_demo-Visit-22c55e?style=flat-square)](https://stellular-swan-0515ad.netlify.app/) [![Repo](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github)](https://github.com/RAYHAN1812/Scholar_Stream) [![API](https://img.shields.io/badge/API-GitHub-181717?style=flat-square&logo=github)](https://github.com/RAYHAN1812/Scholar_Stream_backend)
 
 Students search and apply for scholarships, pay application fees and leave reviews; admins manage scholarships, applications and analytics.
 
@@ -80,8 +80,11 @@ Students search and apply for scholarships, pay application fees and leave revie
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [📚 The Book Haven](https://github.com/RAYHAN1812/The-Book-Heaven) · [live](https://thunderous-speculoos-85e594.netlify.app) | Share and manage books with real-time comments and ratings | React, Firebase, Express, MongoDB, Socket.io |
+| [📚 The Book Haven](https://github.com/RAYHAN1812/The-Book-Heaven) · [live](https://thunderous-speculoos-85e594.netlify.app) · [server](https://github.com/RAYHAN1812/The-Book-Heaven-server) | Share and manage books with real-time comments and ratings | React, Firebase, Express, MongoDB, Socket.io |
 | [🚌 Jatra](https://github.com/RAYHAN1812/jatra-bus-booking) | Bus booking demo with seat map, plus trip finder, cost splitter and packing planner | HTML, CSS, JavaScript |
+| [🏺 X Ceramics](https://github.com/RAYHAN1812/X_Ceramics) · [live](https://xcceramics.vercel.app/) | Tile and ceramics showcase with a catalogue and room visualizer | Next.js, Tailwind CSS |
+| [🎉 Event Management](https://github.com/RAYHAN1812/event-management) · [live](https://event-management3.vercel.app) | Events platform with Google sign-in and an Express API ([server](https://github.com/RAYHAN1812/next-js-server)) | Next.js, NextAuth, Express, MongoDB |
+| [📱 Hero Apps](https://github.com/RAYHAN1812/Hero_app) · [live](https://beautiful-sorbet-0ceabe.netlify.app/) | App-store UI with search, sorting and installs | React, Vite, Tailwind CSS |
 | [🧸 Local Kids Toy Store](https://github.com/RAYHAN1812/kids-toy-store) · [live](https://guileless-twilight-c168e0.netlify.app/) | Marketplace connecting families with local toy sellers | React, Tailwind, Firebase |
 | [🪴 Plant Shop](https://github.com/RAYHAN1812/Plant-Shop) | Responsive plant store landing page | HTML, CSS |
 | [🚨 Emergency Hotline](https://github.com/RAYHAN1812/Emergency-HOTLINE) | Quick-dial emergency service directory | HTML, CSS, JavaScript |
